@@ -1,7 +1,7 @@
 ---
 title: "Empate animado em Portman Road: Ipswich Town anula por duas vezes a vantagem do Aston Villa (2-2)"
-subtitulo: ""
-categoria: ""
+subtitulo: "Alysson Edward e João Gomes marcaram para os Villans na primeira parte, mas os anfitriões responderam em ambos os tempos e somaram um ponto importante."
+categoria: "Premier League"
 type: "news"
 date: "2026-11-28T21:51:41.355Z"
 author: "ChutaPraCanto"
