@@ -1,7 +1,7 @@
 ---
 title: "Empate a um golo no dérbi de Merseyside: autogolo de Jeremie Frimpong anula entrada forte do Liverpool frente ao Everton (1-1)"
-subtitulo: ""
-categoria: ""
+subtitulo: "O médio húngaro abriu o marcador aos cinco minutos, mas um desvio infeliz de Jeremie Frimpong aos 25' ditou a divisão de pontos no Hill Dickinson."
+categoria: "Premier League"
 type: "news"
 date: "2026-11-29T16:17:42.890Z"
 author: "ChutaPraCanto"
