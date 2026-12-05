@@ -1,0 +1,16 @@
+---
+title: "Sporting dá a volta em inferioridade numérica e bate Marítimo em Alvalade (3-2) com bis de Luís Guilherme e golo decisivo de Maxi Araújo"
+subtitulo: "Reduzido a dez unidades desde os descontos da primeira parte, o Sporting anulou a vantagem madeirense construída após o golo inicial do extremo brasileiro."
+categoria: "Sporting CP, Liga Portugal Betclic"
+type: "news"
+date: "2026-12-05T17:17:41.671Z"
+author: "ChutaPraCanto"
+imagem: "/images/uploads/1000137307-20261205171741776-fzb0k.webp"
+---
+
+O **Sporting** reagiu ao desaire no Clássico do Dragão com uma vitória suada e dramática na receção ao **Marítimo** (**3-2**), esta sexta-feira, no jogo de abertura da 13.ª jornada da **Liga Portugal Betclic**. Numa noite marcada pela estreia de **Luis Suárez** como novo capitão dos leões e por quatro alterações no onze de **Paulo Fonseca**, a equipa da casa adiantou-se por **Luís Guilherme**, mas viu o encontro virar por completo antes do intervalo com um autogolo de **Iván Fresneda**, um penálti cometido por **Gonçalo Inácio** e a expulsão de **Eduardo Quaresma** nos descontos. Ainda assim, mesmo reduzido a dez unidades durante toda a segunda parte, o conjunto verde e branco operou nova reviravolta graças a mais um golo de **Luís Guilherme** e ao disparo certeiro de **Maxi Araújo**, subindo provisoriamente ao **3.º lugar** e ficando temporariamente a nove pontos do líder FC Porto, enquanto os madeirenses de **Mitchell van der Gaag** continuam no **16.º posto** (play-off de manutenção).
+
+### **O que definiu a montanha-russa em Alvalade**
+
+-   **Vantagem inicial anulada por autogolo, penálti e vermelho antes do descanso:** Com **João Simões**, **Eduardo Quaresma**, **Flávio Gonçalves** e **Luís Guilherme** lançados de início perante um Marítimo montado em 3x4x3 com dois laterais (**Paulo Henrique** e **Igor Julião**) ao lado do único central de raiz **Gábor Szalai**, o Sporting chegou ao 1-0 aos 21 minutos, num remate rasteiro e colocado de **Luís Guilherme** à entrada da área sem hipóteses para **Fran Vieites**. **Silas Andersen** ainda acertou na barra de cabeça, mas a partida mudou aos 36': na sequência de um livre de **Martín Tejón**, **Iván Fresneda** desviou de cabeça para a própria baliza (1-1). Já nos descontos da primeira metade, **Gonçalo Inácio** cometeu grande penalidade descortinada pelo VAR convertida por **Vladan Danilović** para a reviravolta insular (1-2) e **Eduardo Quaresma** viu cartão vermelho direto aos 45+6' por protestos perante **Luís Godinho** após cometer falta.
+-   **Reação a dez, bis caricato de Luís Guilherme e explosão com Maxi Araújo:** Sem mexer ao intervalo e recuando **Sergi Altimira** para o eixo defensivo, Paulo Fonseca viu a equipa empatar logo no reatamento: um cruzamento de **Luís Guilherme** em direção à baliza não sofreu qualquer desvio de **Flávio Gonçalves** e acabou no fundo das redes (2-2). Mesmo após a saída por queixas físicas de **João Simões**, os leões mantiveram o ascendente anímico e consumaram nova cambalhota pouco depois, quando **Luis Suárez** assistiu **Maxi Araújo** para um remate seco e colocado (3-2). O ala uruguaio ainda viu um segundo golo anulado por fora de jogo aos 79 minutos e a equipa ainda sofreu nos instantes derradeiros, mas segurou os três pontos até ao apito final.
