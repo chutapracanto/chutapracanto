@@ -1,0 +1,16 @@
+---
+title: "SC Braga regressa às vitórias diante do FC Arouca (3-2) numa noite marcada pelo bis e expulsão de Gabri Martínez e drama até aos descontos"
+subtitulo: "Depois de assinar dois golos na primeira parte, Gabri Martínez foi expulso aos 61 minutos, obrigando o SC Braga a sofrer até ao apito final perante a reação arouquense."
+categoria: "SC Braga, Liga Portugal Betclic"
+type: "news"
+date: "2026-12-06T14:00:06.220Z"
+author: "ChutaPraCanto"
+imagem: "/images/uploads/1000137352-20261206140006320-71258.jpg"
+---
+
+O **SC Braga** voltou aos triunfos na **Liga Portugal Betclic** ao derrotar o **FC Arouca** por **3-2**, este sábado, na Pedreira, em encontro da **13.ª jornada**. Depois de uma primeira parte dominadora em que **Gabri Martínez** bisou (pelo meio do empate momentâneo de **Alfonso Trezza**), a formação orientada por **Franclim Carvalho** ficou reduzida a dez elementos à passagem da hora de jogo devido ao cartão vermelho direto exibido ao próprio extremo espanhol, mas resistiu com um golo de **Gabriel Silva** em inferioridade numérica antes de **Barbero** reduzir de penálti aos 85' e de **Nandín** ver o empate anulado por fora de jogo nos descontos. Com este resultado, os arsenalistas chegam aos **21 pontos**, enquanto os arouquenses somam o quarto encontro consecutivo sem vencer.
+
+### **O que definiu a partida na Pedreira**
+
+-   **Domínio minhoto e bis de Gabri Martínez antes do intervalo:** O SC Braga entrou instalado no meio-campo ofensivo e ameaçou cedo por **Ricardo Horta** (ao primeiro poste) e **Pau Víctor** (travado por **Arruabarrena**). O marcador abriu aos **17 minutos**: na sequência de um pontapé de canto, **Ricardo Horta** manteve o lance vivo e serviu **Pau Víctor**, cujo cruzamento encontrou **Gabri Martínez** a deslizar para o 1-0. Contra a corrente do jogo, o FC Arouca igualou aos **26'**, quando **Orest Lebedenko** cruzou da esquerda e **Trezza** ganhou a frente a **Arrey-Mbi** no coração da área para bater o guardião (1-1). Ainda assim, os bracarenses reagiram e voltaram para a frente aos **35'**, num grande gesto técnico de **Gabri Martínez**, que aproveitou um corte incompleto da defesa arouquense após cruzamento de **Gorby** para rematar sem deixar a bola cair no relvado (2-1).
+-   **Expulsão à hora de jogo, resistência com dez e suspense até ao apito final:** No reatamento, o FC Arouca tentou empatar por **Tiago Esgaio** (de cabeça) e **Trezza**, enquanto **Fran Navarro** esbarrou em **Arruabarrena** num contra-ataque lançado por **Pau Víctor**. O rumo do jogo complicou-se para os anfitriões aos **61 minutos**, quando **Gabri Martínez** viu cartão vermelho direto por uma entrada dura sobre **Trezza**. Em superioridade numérica, os visitantes acertaram na trave aos **72'** num livre lateral de **Djouahra**, mas foi o SC Braga a ampliar: **Mario Dorgeles** acelerou pelo corredor direito, cruzou para a área e **Gabriel Silva** aproveitou um alívio deficiente para fazer o 3-1. A emoção regressou aos **85'**, quando **João Pinheiro** assinalou penálti por agarrão na área bracarense após alerta do VAR, permitindo a **Barbero** reduzir (3-2). Já em tempo de compensação, **Nandín** chegou a colocar a bola na baliza minhota, mas o lance foi invalidado por fora de jogo.
