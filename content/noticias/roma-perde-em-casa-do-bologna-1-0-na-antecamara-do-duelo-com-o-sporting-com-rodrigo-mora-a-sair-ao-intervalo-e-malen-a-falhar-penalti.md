@@ -1,6 +1,6 @@
 ---
 title: "Roma perde em casa do Bologna (1-0) na antecâmara do duelo com o Sporting, com Rodrigo Mora a sair ao intervalo e Malen a falhar penálti"
-subtitulo: ""
+subtitulo: "Rodrigo Mora ameaçou por duas vezes na primeira parte mas acabou substituído ao intervalo, numa noite marcada também pela lesão muscular de Wesley."
 categoria: "Serie A"
 type: "news"
 date: "2026-12-06T13:07:14.669Z"
