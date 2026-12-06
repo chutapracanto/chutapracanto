@@ -1,6 +1,6 @@
 ---
 title: "Arsenal empata no dérbi com o Tottenham (1-1), desperdiça oportunidade de alargar vantagem sobre o Manchester City e soma quinto empate seguido"
-subtitulo: ""
+subtitulo: "Mohammed Kudus adiantou os spurs de Roberto De Zerbi aos 37 minutos após cruzamento de Andy Robertson, mas o central brasileiro restabeleceu a igualdade após livre lateral de Declan Rice."
 categoria: "Premier League"
 type: "news"
 date: "2026-12-06T23:28:36.545Z"
