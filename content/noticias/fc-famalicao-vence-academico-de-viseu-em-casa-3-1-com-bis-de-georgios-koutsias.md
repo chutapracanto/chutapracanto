@@ -1,0 +1,16 @@
+---
+title: "FC Famalicão vence Académico de Viseu em casa (3-1) com bis de Georgios Koutsias"
+subtitulo: "Numa partida da 13.ª jornada com muita intensidade desde os primeiros minutos, o FC Famalicão construiu o triunfo com dois golos do ponta de lança grego e resiste agora à espera do FC Alverca x Moreirense."
+categoria: "Liga Portugal Betclic"
+type: "news"
+date: "2026-12-06T23:00:38.554Z"
+author: "ChutaPraCanto"
+imagem: "/images/uploads/1000137361-20261206230038645-ifjuf.jpg"
+---
+
+O **FC Famalicão** deu este domingo um passo importante na subida na tabela da **Liga Portugal Betclic** ao bater o **Académico de Viseu** por **3-1**, em encontro da **13.ª jornada**. Numa partida intensa e movimentada desde os instantes iniciais, o avançado grego **Georgios Koutsias** voltou a destacar-se ao apontar dois golos (o primeiro já em compensação da primeira parte e o segundo de grande penalidade), antes de **Paulinho** relançar a incerteza aos **79 minutos** e de **Tomás Szűcs** fechar as contas nos descontos. Com este resultado, os minhotos somam **16 pontos** aguardando pelo embate entre FC Alverca e Moreirense desta segunda-feira, enquanto os viseenses averbam a **terceira derrota consecutiva**.
+
+### **O que definiu o triunfo famalicense em Vila Nova de Famalicão**
+
+-   **Polémica madrugadora, gesto de fair play de André Clóvis e golo de Koutsias antes do intervalo:** Os primeiros minutos trouxeram logo emoção dupla nas duas áreas: **André Clóvis** chegou a colocar a bola na baliza minhota, mas o árbitro **Sérgio Guelho** assinalou falta ofensiva e aguardou pela revisão do VAR devido a um pedido de grande penalidade de **Óscar Aranda** na área contrária, mandando seguir sem penálti. O extremo espanhol do Famalicão esteve em evidência ao longo da primeira parte, com um cruzamento tenso sem emenda aos 13', um remate desenquadrado em posição frontal aos 23' e uma investida travada por **Ewerton** — que também respondeu a um disparo potente de **Koutsias** —, enquanto **Nils Mortimer** tentou surpreender **Carević** de muito longe aos 32'. Antes do descanso, **André Clóvis** protagonizou um gesto assinalável de desportivismo ao atirar a bola para fora com a baliza deserta depois de **Finn van Breemen** cair queixoso numa disputa de bola; já nos descontos, **Tom van de Looi** lançou **Gil Dias** em velocidade e o ressalto do seu remate em **Ewerton** sobrou para **Koutsias** inaugurar o marcador (1-0).
+-   **Penálti do avançado grego, resposta imediata de Paulinho e sentença de Szűcs nos descontos:** No reatamento (49'), **Carević** aplicou-se para travar um livre direto potente de **Masseguem**, antes de **Aranda** volver a falhar o alvo numa transição rápida aos 64'. O FC Famalicão ampliou pouco depois da marca dos onze metros: **Gambor** derrubou **Rodrigo Pinheiro** na área e **Koutsias** converteu com força o castigo máximo para bisar (2-0). O Académico reagiu quase de imediato e reduziu aos **79 minutos**, quando o suplente **Paulinho** encostou após boa iniciativa de **Gohi** pelo corredor esquerdo (2-1). Contudo, já em tempo de compensação, **Aboubakar** arrancou e rematou contra o guarda-redes viseense, deixando a bola solta no coração da área para **Tomás Szűcs** selar o **3-1** final.
