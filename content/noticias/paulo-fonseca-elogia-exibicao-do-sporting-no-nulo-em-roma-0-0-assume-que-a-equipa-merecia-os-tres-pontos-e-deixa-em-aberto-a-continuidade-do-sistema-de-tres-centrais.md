@@ -8,7 +8,7 @@ author: "ChutaPraCanto"
 imagem: "/images/uploads/1000137407-20261209102308197-z0fvf.webp"
 ---
 
-O treinador do **Sporting**, **Paulo Fonseca**, mostrou-se muito satisfeito com a resposta competitiva da sua equipa no empate sem golos diante da **Roma** (**0-0**), no Estádio Olímpico, a contar para a **6.ª jornada da fase de liga da Liga dos Campeões**, embora tenha admitido frustração pelo resultado final, considerando que os leões fizeram por merecer o triunfo. Em declarações na _flash interview_ à **Sport TV**, o técnico português explicou os motivos táticos por trás da aposta no esquema de **três centrais** (3-4-3), destacou o facto de os italianos não terem somado sequer um golo esperado (_expected goals_) e abordou ainda a titularidade de **Rui Silva** na baliza e as contas do apuramento europeu, onde os verde e brancos passam a contabilizar **11 pontos**.
+O treinador do **Sporting**, **Paulo Fonseca**, mostrou-se muito satisfeito com a resposta competitiva da sua equipa no empate sem golos diante da **Roma** (**0-0**), no Estádio Olímpico, a contar para a **6.ª jornada da fase de liga da Liga dos Campeões**, embora tenha admitido frustração pelo resultado final, considerando que os leões fizeram por merecer o triunfo. Em declarações na _flash interview_ à **Sport TV**, o técnico português explicou os motivos táticos por trás da aposta no esquema de **três centrais** (3-4-3), destacou o facto de os italianos não terem somado sequer um golo esperado e abordou ainda a titularidade de **Rui Silva** na baliza e as contas do apuramento europeu, onde os verde e brancos passam a contabilizar **11 pontos**.
 
 ### **Os pontos essenciais da análise de Paulo Fonseca à _Sport TV_**
 
