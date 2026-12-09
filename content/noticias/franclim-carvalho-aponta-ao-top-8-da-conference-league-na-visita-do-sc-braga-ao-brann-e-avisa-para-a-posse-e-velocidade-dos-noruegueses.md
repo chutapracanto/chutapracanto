@@ -1,0 +1,17 @@
+---
+title: "Franclim Carvalho aponta ao top-8 da Conference League na visita do SC Braga ao Brann e avisa para a posse e velocidade dos noruegueses"
+subtitulo: "Franclim Carvalho destacou o conforto com bola da equipa norueguesa e apontou à solidez defensiva para potenciar a qualidade ofensiva minhota."
+categoria: "SC Braga, Conference League"
+type: "news"
+date: "2026-12-09T22:27:04.479Z"
+author: "ChutaPraCanto"
+imagem: "/images/uploads/1000137426-20261209222704528-4hnr9.jpg"
+---
+
+Na conferência de imprensa de antevisão ao encontro desta quinta-feira frente ao **Brann**, na Noruega, a contar para a **5.ª jornada da fase de liga da Liga Conferência (Conference League)**, o treinador do **SC Braga**, **Franclim Carvalho**, assumiu que um triunfo deixa os arsenalistas muito perto de assegurar o apuramento direto para os oitavos de final entre os **oito primeiros classificados**. Com apenas duas rondas por disputar nesta fase (a deslocação a Bergen e a receção ao **Egnatia** na próxima semana), o técnico minhoto prometeu apresentar a equipa na máxima força, detalhou os mecanismos ofensivos da formação norueguesa e desdramatizou os três golos sofridos nos últimos dois encontros internos.
+
+### **Os pontos-chave da antevisão de Franclim Carvalho**
+
+-   **Passo determinante rumo ao top-8 e aposta na máxima força:** Franclim Carvalho sublinhou o peso decisivo das duas últimas partidas da fase de liga para evitar o _playoff_ e entrar diretamente nos oitavos de final: _"Amanhã é quinta-feira e temos um jogo muito importante. O nosso principal objetivo nesta competição é ficar nos oito primeiros classificados para conseguir o apuramento direto para os oitavos de final. Se ganharmos amanhã, damos um passo determinante para isso. Só nos restam dois jogos: o de amanhã e o da próxima semana em casa com o Egnatia. Por isso, amanhã é fundamental começarmos na máxima força, com os jogadores que dão mais garantias para executar o plano de jogo e conquistar os três pontos."_
+-   **Raio-X ao Brann (posse atrativa, extremos velozes e movimentos do avançado):** O treinador bracarense destacou a qualidade da equipa norueguesa com bola e garantiu que os guerreiros do Minho têm o plano estudado para cada zona do relvado: _"É uma equipa que tem muito conforto com a bola, procura controlar o jogo através da posse e atrair o adversário para depois explorar a velocidade dos dois extremos. Também tem uma dinâmica interessante no corredor central, com o avançado a baixar para criar superioridade. Sabemos exatamente o que fazer sem bola em diferentes zonas do campo e, com bola, temos de manter a nossa identidade e fazer o nosso jogo."_
+-   **Análise aos golos sofridos frente a Casa Pia e Arouca:** Confrontado com os três golos encaixados nos dois jogos mais recentes (em Rio Maior diante do Casa Pia e na pedreira frente ao Arouca), o técnico rejeitou qualquer alarme, apontando ao rigor defensivo como aliado da capacidade goleadora da equipa: _"Sabemos como sofremos esses golos, tanto em Rio Maior contra o Casa Pia como em casa com o Arouca. Tivemos inferioridade numérica com o Arouca durante 30 minutos e o adversário fez um golo de penálti que poderíamos ter evitado. Sabemos exatamente o que aconteceu. Nem tudo estava bem quando não sofríamos golos, nem tudo está mal agora por termos sofrido três golos em dois jogos. Obviamente que não sofrer golos facilita a nossa tarefa, porque temos qualidade na frente para encontrar o caminho da baliza e marcar. Isso aproxima-nos da vitória, que é o nosso principal objetivo amanhã."_
