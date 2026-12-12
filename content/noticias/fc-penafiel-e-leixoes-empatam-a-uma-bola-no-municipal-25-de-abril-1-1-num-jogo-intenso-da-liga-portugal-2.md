@@ -1,0 +1,16 @@
+---
+title: "FC Penafiel e Leixões empatam a uma bola no Municipal 25 de Abril (1-1) num jogo intenso da Liga Portugal 2"
+subtitulo: "Privadas das figuras Max Svensson e Lourenço Henriques, as equipas de José Manuel Aira e Carlos Fangueiro proporcionaram 90 minutos abertos na 14.ª jornada."
+categoria: "Liga Portugal 2 MeuSuper"
+type: "news"
+date: "2026-12-12T22:40:57.349Z"
+author: "ChutaPraCanto"
+imagem: "/images/uploads/1000137506-20261212224057438-b4pxw.webp"
+---
+
+**Bryan Róchez e Schutte assinaram uma resposta relâmpago na primeira parte e Miguel Oliveira segurou o empate entre FC Penafiel e Leixões no Municipal 25 de Abril (1-1)**, este sábado, em encontro da **14.ª jornada da Liga Portugal 2 Meu Super**. Num duelo que arrancou com uma homenagem aos **50 anos do Poder Local Democrático** e em que ambas as equipas procuravam regressar aos triunfos mesmo privadas de figuras nucleares como **Max Svensson** (7 golos e 4 assistências em 13 jogos pelos durienses) e o castigado **Lourenço Henriques** (internacional sub-21 português da defesa matosinhense), o avançado hondurenho inaugurou o marcador após jogada de **Rúben Pina**, mas os anfitriões igualaram logo na reposição de bola ao centro. Na segunda metade, num encontro aberto e muito disputado, o guarda-redes **Miguel Oliveira** exibiu-se a grande nível para travar a pressão dos «bebés do mar», negando o golo decisivo a **Salvador Agra** perto do apito final.
+
+### **O que definiu a divisão de pontos no Estádio Municipal 25 de Abril**
+
+-   **Golo de Bryan Róchez e resposta relâmpago de Schutte ainda na primeira parte:** Apesar do maior ascendente territorial inicial do conjunto orientado por **José Manuel Aira**, as ocasiões mais perigosas da primeira metade pertenceram à formação de Matosinhos comandada por **Carlos Fangueiro**. Numa excelente combinação coletiva culminada por uma grande iniciativa de **Rúben Pina**, o goleador **Bryan Róchez** confirmou o momento de forma nesta primeira volta ao inaugurar o marcador. A reação penafidelense, porém, foi imediata: logo após a saída de bola no círculo central, **Schutte** atacou a profundidade com um movimento de rutura e bateu a defensiva leixonense — num lance em que **Semeu** revelou desatenção na marcação e **Fernando Fonseca** não chegou a tempo na dobra — para fazer o **1-1**. Antes do intervalo, **Róchez** ainda dispôs de boa posição na área para bisar, mas atirou ao lado.
+-   **Intensidade alta após o descanso, duelo tático entre os bancos e muro Miguel Oliveira:** O segundo tempo manteve a intensidade e subiu de agressividade — com o FC Penafiel a ver três cartões amarelos num espaço de cinco minutos —, transformando o encontro numa partida de parada e resposta. Depois de uma entrada mais forte do Leixões, as substituições operadas por **José Manuel Aira** (retirando **Clau Mendes** para apostar num ataque mais móvel) permitiram aos durienses crescer e instalar-se no meio-campo contrário, ao passo que **Carlos Fangueiro** respondeu refrescando a frente ofensiva para dotar os «bebés do mar» de uma referência mais fixa. Na baliza caseira, **Miguel Oliveira** assumiu o papel de figura da reta final com defesas decisivas, negando o **1-2** a **Salvador Agra** perto dos 90 minutos e garantindo um ponto para cada equipa num duelo em que o Leixões deixou a sensação de ter estado mais perto da vitória.
