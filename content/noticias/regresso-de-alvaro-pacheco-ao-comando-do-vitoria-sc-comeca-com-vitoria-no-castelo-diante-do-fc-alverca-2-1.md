@@ -1,0 +1,16 @@
+---
+title: "Regresso de Álvaro Pacheco ao comando do Vitória SC começa com vitória no Castelo diante do FC Alverca (2-1)"
+subtitulo: "Depois de construir uma vantagem de 2-0 antes do intervalo, a equipa da casa resistiu à melhoria tática do FC Alverca na segunda metade e regressou às vitórias."
+categoria: "Liga Portugal Betclic"
+type: "news"
+date: "2026-12-13T20:10:10.257Z"
+author: "ChutaPraCanto"
+imagem: "/images/uploads/1000137523-20261213201010368-u4bgd.jpg"
+---
+
+O regresso de **Álvaro Pacheco** ao banco do **Vitória SC** ficou este domingo assinalado por um triunfo importante na receção ao **FC Alverca** (**2-1**), no Estádio D. Afonso Henriques, em partida da **14.ª jornada da Liga Portugal Betclic**. Os conquistadores impuseram um domínio claro nos primeiros 45 minutos e construíram uma vantagem de dois golos com forte protagonismo de **Gonçalo Nogueira** — autor do **1-0** aos **10 minutos** e da assistência milimétrica para **Samu** ampliar aos **37'**. Na etapa complementar, uma alteração tática dos ribatejanos reabriu o encontro logo aos **52 minutos**, quando **Dawda Camara** reduziu para **2-1** na sequência de um remate ao poste de **Matheus França**, mas o guarda-redes polaco **Oliwier Zych** segurou a vantagem vimaranense até ao apito final.
+
+### **O que definiu a vitória do Vitória SC no regresso de Álvaro Pacheco**
+
+-   **Domínio total na primeira parte com golo e assistência de Gonçalo Nogueira (2-0 ao intervalo):** A equipa da casa entrou mandona, assumiu a posse de bola e chegou cedo à vantagem: aos **10 minutos**, na sequência de um lançamento lateral favorável aos visitantes, o esférico sobrou no corredor central para **Gonçalo Nogueira**, que arriscou de meia distância e beneficiou de um desvio num defensor contrário para inaugurar o marcador. O jogo registou depois oportunidades de bola parada para ambos os lados — **Sidibé** cabeceou por cima num canto para os minhotos, **Baseya** desviou ao lado após livre lateral de **Chiquinho** e **Ndoye** cabeceou de cima para baixo à figura de **Matheus Mendes** — antes de o Vitória SC dilatar aos **37 minutos**: **Gustavo Silva** ganhou o duelo na direita e **Gonçalo Nogueira** descobriu a desmarcação de **Samu** com um passe de grande qualidade, permitindo ao médio finalizar de primeira com o pé esquerdo para o **2-0**.
+-   **Reação tática do FC Alverca, golo de Dawda Camara (52') e defesas seguras de Zych até ao fim:** Para o segundo tempo, o FC Alverca apresentou uma nova organização tática e reentrou na discussão do resultado logo aos **52 minutos**: **Matheus França** flectiu da direita para o meio e atirou ao poste, **Chiquinho** tocou a bola em posição legal por centímetros e **Dawda Camara** apareceu atrás a empurrar para o **2-1**. Embalados pelo golo, os ribatejanos ameaçaram o empate num remate de primeira de **Chiquinho** a passe de **Camara**, travado sem dificuldade por **Zych**. Na reta final, os conquistadores procuraram matar a partida por **Tomás Rodrigues** (81', num remate de pé esquerdo muito perto do poste) e por um cabeceamento sem força de **Gustavo Silva**, enquanto **Dawda Camara** obrigou **Zych** a uma boa intervenção num disparo potente antes de se confirmar o regresso vitorioso de **Álvaro Pacheco** a Guimarães.
