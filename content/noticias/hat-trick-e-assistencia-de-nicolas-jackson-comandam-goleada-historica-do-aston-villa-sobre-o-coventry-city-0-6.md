@@ -1,0 +1,16 @@
+---
+title: "Hat-trick e assistência de Nicolas Jackson comandam goleada histórica do Aston Villa sobre o Coventry City (0-6)"
+subtitulo: "Com este triunfo categórico fora de portas, os villans sobem ao 8.º lugar (22 pontos) e o avançado senegalês chega aos nove golos na prova, apenas atrás de Erling Haaland."
+categoria: "Premier League"
+type: "news"
+date: "2026-12-13T19:25:50.196Z"
+author: "ChutaPraCanto"
+imagem: "/images/uploads/1000137521-20261213192550323-zi9dv.jpg"
+---
+
+O **Aston Villa** protagonizou este domingo a maior goleada da temporada na **Premier League** ao derrotar o **Coventry City** por expressivos **0-6**, em partida referente à **15.ª jornada**. Num dérbi das _West Midlands_ de sentido único, a formação orientada por **Unai Emery** alargou para **11 encontros** a sua série de invencibilidade no campeonato e subiu ao **8.º lugar**, com **22 pontos**, impulsionada por uma exibição demolidora de **Nicolas Jackson** — autor de um _hat-trick_ e de uma assistência, passando a somar **9 golos na prova** (apenas atrás dos 13 de Erling Haaland) e **12 em toda a época**. Mesmo após a saída prematura de **Leon Goretzka** por lesão, os _villans_ marcaram por duas vezes antes dos 20 minutos através de **Jackson** e **Johan Manzambi**, viram o VAR anular um tento a **Mbaye**, e desmoronaram por completo a equipa de **Frank Lampard** na segunda metade com novo golo de **Jackson** (49'), um bis relâmpago do brasileiro **Alysson** (78' e 80') e o fecho da conta pelo avançado senegalês em cima dos **90 minutos**, impedindo o Coventry (15.º, com 15 pontos) de somar quatro triunfos caseiros seguidos no escalão principal pela primeira vez desde novembro de 1999.
+
+### **O que definiu a goleada do Aston Villa no dérbi das _West Midlands_**
+
+-   **Entrada fulgurante antes dos 20 minutos apesar da lesão de Goretzka e golo anulado pelo VAR:** Mesmo contrariado pela substituição precoce de **Goretzka**, por problemas físicos, o conjunto de **Unai Emery** entrou avassalador e construiu uma vantagem de dois golos ainda nos primeiros vinte minutos. Primeiro, o capitão **John McGinn** isolou **Nicolas Jackson** para o **0-1**; cinco minutos depois, **Johan Manzambi** ampliou para **0-2** na sequência de um pontapé de canto. Os _villans_ chegaram mesmo a festejar o terceiro ainda antes do intervalo por intermédio de **Mbaye**, mas o lance acabou invalidado pelo VAR por posição de fora de jogo.
+-   **Erro de Bobby Thomas após o descanso, bis de Alysson em dois minutos e _hat-trick_ de Jackson:** A resistência da turma comandada por **Frank Lampard** ruiu definitivamente logo no reatamento, aos **49 minutos**, quando **Johan Manzambi** aproveitou uma falha de **Bobby Thomas** e serviu **Nicolas Jackson** para o bis (**0-3**). Sem capacidade de resposta dos anfitriões, o Aston Villa transformou o triunfo numa goleada histórica na reta final: o brasileiro **Alysson** brilhou ao faturar por duas vezes num espaço de dois minutos (**78'** e **80'**), antes de **Nicolas Jackson** selar o **0-6** e completar o seu _hat-trick_ em cima do minuto **90**, isolando-se como segundo melhor marcador da Premier League (9 golos, superando o grupo de 7 onde figuram Alexander Isak, Thierno Barry e Dominic Calvert-Lewin).
