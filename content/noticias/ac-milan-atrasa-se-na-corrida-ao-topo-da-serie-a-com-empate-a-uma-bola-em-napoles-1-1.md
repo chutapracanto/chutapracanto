@@ -1,6 +1,6 @@
 ---
 title: "AC Milan atrasa-se na corrida ao topo da Serie A com empate a uma bola em Nápoles (1-1)"
-subtitulo: ""
+subtitulo: "Na 15.ª jornada da Serie A, Gonçalo Ramos cumpriu os 90 minutos e Alisson Santos foi a jogo num encontro decidido na segunda parte com golos de Pulisic e McTominay."
 categoria: "Serie A"
 type: "news"
 date: "2026-12-13T22:30:28.025Z"
